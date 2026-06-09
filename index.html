@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jose de Mesa, Project Manager &amp; Industrial Engineer</title>
+<meta name="description" content="Jose de Mesa, Project/Product Manager and Industrial Engineer from De La Salle University. Experience across project delivery, supply chain, and operations.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d1d1f; --grey:#6e6e73; --light:#86868b;
+    --bg:#ffffff; --bg-alt:#f5f5f7; --line:#d2d2d7;
+    --accent:#0071e3; --hair:#e8e8ed;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+  body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--bg);line-height:1.47;-webkit-font-smoothing:antialiased;letter-spacing:-.01em}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+  a{color:inherit;text-decoration:none}
+  .nav{position:sticky;top:0;z-index:50;backdrop-filter:saturate(180%) blur(20px);background:rgba(255,255,255,.72);border-bottom:1px solid var(--hair)}
+  .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:48px}
+  .nav .name{font-weight:600;font-size:.95rem}
+  .nav .links{display:flex;gap:26px}
+  .nav .links a{font-size:.8rem;color:var(--grey);transition:color .2s}
+  .nav .links a:hover{color:var(--ink)}
+  @media(max-width:560px){.nav .links{display:none}}
+  .hero{min-height:78vh;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:90px 0 70px}
+  .hero .eyebrow{font-size:.92rem;font-weight:600;color:var(--accent);margin-bottom:14px}
+  .hero h1{font-weight:700;font-size:clamp(3rem,11vw,6.2rem);line-height:1.04;letter-spacing:-.035em}
+  .hero .sub{font-size:clamp(1.2rem,3vw,1.7rem);color:var(--grey);font-weight:500;margin-top:18px}
+  .hero .cta-row{margin-top:34px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+  .btn{font-size:1rem;font-weight:500;padding:11px 22px;border-radius:980px;transition:transform .2s,background .2s,opacity .2s}
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover{opacity:.86}
+  .btn-ghost{color:var(--accent)}
+  .btn-ghost:hover{text-decoration:underline}
+  .btn:active{transform:scale(.97)}
+  .feature{background:var(--bg-alt);padding:96px 0;text-align:center}
+  .feature .kicker{font-size:.85rem;font-weight:600;color:var(--accent);margin-bottom:12px}
+  .feature h2{font-size:clamp(2rem,5vw,3.2rem);font-weight:700;letter-spacing:-.03em;line-height:1.08;max-width:18ch;margin:0 auto}
+  .feature p{font-size:1.15rem;color:var(--grey);max-width:54ch;margin:22px auto 0;font-weight:450}
+  .feature .stat{font-size:.82rem;font-weight:600;color:var(--light);letter-spacing:.04em;margin-top:30px}
+  section{padding:90px 0}
+  .sec-head{text-align:center;margin-bottom:56px}
+  .sec-head h2{font-size:clamp(2rem,5vw,3rem);font-weight:700;letter-spacing:-.03em}
+  .sec-head p{color:var(--grey);font-size:1.1rem;margin-top:12px;font-weight:450}
+  .about p{font-size:clamp(1.3rem,3.4vw,1.9rem);font-weight:500;letter-spacing:-.02em;line-height:1.32;text-align:center;max-width:24ch;margin:0 auto;color:var(--ink)}
+  .about .muted{color:var(--light)}
+  .exp{display:flex;flex-direction:column;gap:18px}
+  .card{background:var(--bg-alt);border-radius:22px;padding:34px 36px;transition:transform .35s cubic-bezier(.16,1,.3,1),box-shadow .35s}
+  .card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(0,0,0,.07)}
+  .card .top{display:flex;justify-content:space-between;align-items:baseline;gap:18px;flex-wrap:wrap;margin-bottom:6px}
+  .card h3{font-size:1.4rem;font-weight:600;letter-spacing:-.02em}
+  .card .when{font-size:.86rem;color:var(--light);font-weight:500;white-space:nowrap}
+  .card .org{color:var(--accent);font-weight:500;font-size:1rem;margin-bottom:16px}
+  .card ul{list-style:none;display:flex;flex-direction:column;gap:9px}
+  .card li{position:relative;padding-left:20px;color:var(--grey);font-size:1rem;font-weight:450}
+  .card li::before{content:"";position:absolute;left:2px;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--accent);opacity:.55}
+  .skills{background:var(--bg-alt);padding:90px 0}
+  .skill-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+  .skill-card{background:var(--bg);border-radius:22px;padding:32px}
+  .skill-card h4{font-size:1.05rem;font-weight:600;margin-bottom:18px}
+  .tags{display:flex;flex-wrap:wrap;gap:9px}
+  .tag{font-size:.9rem;color:var(--ink);background:var(--bg-alt);border:1px solid var(--hair);padding:7px 14px;border-radius:980px;font-weight:450}
+  .edu{text-align:center}
+  .edu h3{font-size:1.9rem;font-weight:600;letter-spacing:-.02em}
+  .edu .school{color:var(--grey);font-size:1.15rem;margin-top:8px;font-weight:450}
+  footer{background:var(--bg-alt);padding:80px 0 60px;text-align:center;border-top:1px solid var(--hair)}
+  footer .big{font-size:clamp(1.8rem,5vw,3rem);font-weight:700;letter-spacing:-.03em;margin-bottom:24px}
+  footer .links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+  footer .links a{color:var(--accent);font-size:1.05rem;font-weight:450;transition:opacity .2s}
+  footer .links a:hover{opacity:.7}
+  .copyright{font-size:.8rem;color:var(--light)}
+  @media(prefers-reduced-motion:no-preference){
+    .reveal{opacity:0;transform:translateY(30px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+    .reveal.in{opacity:1;transform:none}
+  }
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:4px}
+</style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="wrap">
+    <span class="name">Jose de Mesa</span>
+    <div class="links">
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="eyebrow">Project &amp; Product Management · Industrial Engineering</div>
+    <h1>Jose de Mesa</h1>
+    <p class="sub">Industrial Engineer.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#contact">Get in touch</a>
+      <a class="btn btn-ghost" href="#experience">See my work&nbsp;&rsaquo;</a>
+    </div>
+  </header>
+</div>
+
+<div class="feature reveal">
+  <div class="wrap">
+    <div class="kicker">2026 National Champion</div>
+    <h2>PIIE National Convention &amp; Student Summit, Feasibility Study Winner.</h2>
+    <p>Our team took first place in the national feasibility study competition of the Philippine Institute of Industrial Engineers.</p>
+    <div class="stat">1ST PLACE · PIIE NCS 2026</div>
+  </div>
+</div>
+
+<div class="wrap">
+  <section class="about" id="about">
+    <p>Turning ambiguous problems into structured plans, and shipping them <span class="muted">on time.</span></p>
+  </section>
+
+  <section id="experience">
+    <div class="sec-head reveal">
+      <h2>Experience</h2>
+      <p>Project delivery, supply chain, and operations.</p>
+    </div>
+    <div class="exp">
+      <article class="card reveal">
+        <div class="top">
+          <h3>Technical Supply Chain &amp; Logistics Intern</h3>
+          <span class="when">Jan to Apr 2026</span>
+        </div>
+        <div class="org">Century Pacific Food, Inc.</div>
+        <ul>
+          <li>Ran warehouse profiling and capacity analysis to surface over and under utilized storage areas.</li>
+          <li>Led process mapping and stakeholder interviews to align SOPs with day to day operations.</li>
+          <li>Built a warehouse audit checklist and operational factbook to standardize assessments.</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="top">
+          <h3>Business Development Intern</h3>
+          <span class="when">Apr to Jul 2025</span>
+        </div>
+        <div class="org">Zendease by 1Export</div>
+        <ul>
+          <li>Conducted market and gap analysis on SME financing, benchmarking banks against fintech.</li>
+          <li>Designed and ran qualitative SME interviews, translating insights into recommendations.</li>
+          <li>Developed process flowcharts and pricing strategies for logistics operations.</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="top">
+          <h3>Junior IT Project Manager</h3>
+          <span class="when">Jan to Jul 2025</span>
+        </div>
+        <div class="org">Edufied</div>
+        <ul>
+          <li>Managed project tracking with Jira, Microsoft Planner, and Microsoft Lists.</li>
+          <li>Led a team of four to deliver two websites, Filpass and Talentfied.</li>
+          <li>Facilitated daily scrums and reported progress directly to the CEO.</li>
+        </ul>
+      </article>
+      <article class="card reveal">
+        <div class="top">
+          <h3>IT Technical Recruiter</h3>
+          <span class="when">2021 to 2022</span>
+        </div>
+        <div class="org">experrt</div>
+        <ul>
+          <li>Built and managed talent pipelines using Boolean search techniques.</li>
+          <li>Coordinated recruitment end to end, including screening and interviews.</li>
+          <li>Maintained candidate databases for ongoing hiring needs.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+</div>
+
+<section class="skills" id="skills">
+  <div class="wrap">
+    <div class="sec-head reveal"><h2>Skills &amp; Tools</h2></div>
+    <div class="skill-grid">
+      <div class="skill-card reveal">
+        <h4>Project Management</h4>
+        <div class="tags">
+          <span class="tag">Jira</span><span class="tag">Scrum</span><span class="tag">Microsoft Planner</span>
+          <span class="tag">Microsoft Lists</span><span class="tag">Notion</span><span class="tag">Stakeholder Reporting</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Industrial Engineering</h4>
+        <div class="tags">
+          <span class="tag">Process Mapping</span><span class="tag">Capacity Analysis</span>
+          <span class="tag">Gap Analysis</span><span class="tag">Optimization</span>
+        </div>
+      </div>
+      <div class="skill-card reveal">
+        <h4>Technical</h4>
+        <div class="tags">
+          <span class="tag">Excel</span><span class="tag">MATLAB</span><span class="tag">Python</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <section class="edu" id="education">
+    <div class="sec-head reveal" style="margin-bottom:36px"><h2>Education</h2></div>
+    <div class="reveal">
+      <h3>BS Industrial Engineering</h3>
+      <div class="school">De La Salle University, Manila</div>
+    </div>
+  </section>
+</div>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="big reveal">Let's connect.</div>
+    <div class="links reveal">
+      <a href="mailto:rojodmesa@gmail.com">rojodmesa@gmail.com</a>
+      <a href="tel:+639669711824">0966 971 1824</a>
+      <a href="#" rel="noopener">LinkedIn</a>
+      <a href="#" rel="noopener">GitHub</a>
+    </div>
+    <div class="copyright">© 2026 Jose de Mesa · Bacoor, Cavite</div>
+  </div>
+</footer>
+
+<script>
+  const io=new IntersectionObserver((es)=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
